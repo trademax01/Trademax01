@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TradeMax</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMzMwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImF1IiB4MT0iMCIgeTE9IjEiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYzk4MjJiIi8+PHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiNmZmNjNjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmU3YTgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2F1KSIgc3Ryb2tlLXdpZHRoPSIyMCI+PHBhdGggY2xhc3M9InJpbmciIHBhdGhMZW5ndGg9IjEiIGQ9Ik0yMzIgODJBMTEwIDExMCAwIDEgMSAxNzggNDIiLz4KPHBhdGggY2xhc3M9ImFycm93IiBwYXRoTGVuZ3RoPSIxIiBkPSJNNjIgMjI2QzQ4IDE5MCA2NiAxNjIgMTAwIDEzNkwyMzAgMzgiLz48L2c+CjxwYXRoIGNsYXNzPSJoZWFkIiBmaWxsPSJ1cmwoI2F1KSIgZD0iTTE5NiAyNEwyNTggMThMMjQ2IDgwWiIvPgo8ZyBmaWxsPSJ1cmwoI2F1KSI+PHBhdGggY2xhc3M9ImJhciBiMSIgZD0iTTkyIDIxMFYxODBMMTAzIDE2NEwxMTQgMTgwVjIxOFoiLz48cGF0aCBjbGFzcz0iYmFyIGIyIiBkPSJNMTI0IDIyMlYxNThMMTM1IDE0MkwxNDYgMTU4VjIyNFoiLz48cGF0aCBjbGFzcz0iYmFyIGIzIiBkPSJNMTU2IDIyNFYxMzRMMTY3IDExOEwxNzggMTM0VjIxOFoiLz48cGF0aCBjbGFzcz0iYmFyIGI0IiBkPSJNMTg4IDIxNFYxMDhMMTk5IDkyTDIxMCAxMDhWMjAwWiIvPjwvZz4KPHRleHQgY2xhc3M9IndvcmQiIHg9IjE0MCIgeT0iMzEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI4MDAiIGxldHRlci1zcGFjaW5nPSI3IiBmaWxsPSJ1cmwoI2F1KSI+VFJBREVNQVg8L3RleHQ+PC9zdmc+">
+<style>
+:root{color-scheme:dark;--g:#ffcc66;--c:#111;--l:#332a18;--up:#26c08a;--dn:#f0596e}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#eee;font:15px/1.5 system-ui,sans-serif}
+header{text-align:center;padding:12px}header img{width:150px}
+main{padding:10px;display:grid;gap:12px;max-width:1400px;margin:auto}
+h2{color:var(--g);font-size:1.1rem;margin:0 0 8px}
+section{background:var(--c);border:1px solid var(--l);border-radius:8px;padding:12px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:8px}
+iframe{width:100%;height:340px;border:0}
+input,select,button{font:inherit;padding:9px;background:#000;color:#eee;border:1px solid var(--l);border-radius:6px;min-width:0}
+button{background:var(--g);color:#000;font-weight:700;cursor:pointer}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid var(--l);text-align:left}
+.BUY{color:var(--up)}.SELL{color:var(--dn)}
+
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:radial-gradient(900px 400px at 50% 0,#1c1607,#050505 70%) #050505}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:18px;overflow-x:auto;padding:10px 16px;background:#050505ee;border-bottom:1px solid var(--l);white-space:nowrap}
+nav b{color:var(--g);letter-spacing:.08em;margin-right:auto}
+nav a{color:#ddd;text-decoration:none}nav a:hover{color:var(--g)}
+header{padding:28px 16px 12px}header img{width:170px;border-radius:12px}
+header h1{margin:8px 0 4px;font-size:clamp(1.5rem,6vw,2.4rem)}header p{margin:0;color:#aaa}
+main{gap:18px;padding:16px;max-width:1200px}
+section{background:linear-gradient(#15130e,#0d0d0d);border-radius:14px;padding:18px;box-shadow:0 12px 30px #0008}
+h2{padding-bottom:8px;border-bottom:1px solid var(--l)}
+.grid>div{border:1px solid var(--l);border-radius:10px;padding:10px;background:#080808}
+input,select,button{border-radius:10px;min-height:44px}
+button:hover{filter:brightness(1.1)}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+main>p{text-align:center;color:#888;font-size:.85rem}
+
+#intro{position:fixed;inset:0;z-index:20;background:#000;display:grid;place-content:center;justify-items:center;gap:22px;overflow:hidden;animation:bye .8s 3s forwards}
+#intro img{width:min(72vw,340px);mix-blend-mode:lighten;animation:zoom 2.6s cubic-bezier(.2,.7,.2,1) both}
+#intro::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,#ffcc6640 50%,transparent 60%);transform:translateX(-100%);animation:shine 1.2s 1.4s forwards;pointer-events:none}
+#intro i{width:180px;height:2px;background:var(--g);transform:scaleX(0);animation:load 2.8s .2s forwards}
+@keyframes zoom{from{opacity:0;transform:scale(1.5);filter:blur(14px) brightness(2)}60%{opacity:1;filter:blur(0) drop-shadow(0 0 30px #ffcc6699)}to{opacity:1;transform:scale(1)}}
+@keyframes shine{to{transform:translateX(100%)}}
+@keyframes load{to{transform:scaleX(1)}}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){#intro{display:none}}
+
+#intro .mark{width:min(72vw,340px);filter:drop-shadow(0 0 18px #ffcc6666)}
+#intro .ring,#intro .arrow{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.1s ease forwards}
+#intro .arrow{animation-delay:.8s}
+#intro .head,#intro .word{opacity:0;animation:show .5s forwards 1.8s}
+#intro .word{animation-delay:2.1s}
+#intro .bar{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:rise .45s cubic-bezier(.2,1.4,.4,1) forwards}
+#intro .b1{animation-delay:1.1s}#intro .b2{animation-delay:1.25s}#intro .b3{animation-delay:1.4s}#intro .b4{animation-delay:1.55s}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes show{to{opacity:1}}@keyframes rise{to{transform:scaleY(1)}}
+#intro{animation-delay:3.4s}
+
+#fab{position:fixed;right:14px;bottom:90px;z-index:10;width:58px;height:58px;border-radius:50%;padding:0;display:grid;place-items:center;touch-action:none;box-shadow:0 6px 20px #ffcc6666}
+#calc{width:min(92vw,380px);background:#111;color:#eee;border:1px solid var(--g);border-radius:14px;padding:18px}
+#calc::backdrop{background:#000b}
+#calc label{display:grid;gap:4px;font-size:.85rem}#calc input{width:100%}
+</style>
+</head>
+<body>
+<div id="intro" onclick="this.remove()" aria-hidden="true"><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 330"><defs><linearGradient id="au2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c9822b"/><stop offset=".55" stop-color="#ffcc66"/><stop offset="1" stop-color="#ffe7a8"/></linearGradient></defs>
+<g fill="none" stroke="url(#au2)" stroke-width="20"><path class="ring" pathLength="1" d="M232 82A110 110 0 1 1 178 42"/>
+<path class="arrow" pathLength="1" d="M62 226C48 190 66 162 100 136L230 38"/></g>
+<path class="head" fill="url(#au2)" d="M196 24L258 18L246 80Z"/>
+<g fill="url(#au2)"><path class="bar b1" d="M92 210V180L103 164L114 180V218Z"/><path class="bar b2" d="M124 222V158L135 142L146 158V224Z"/><path class="bar b3" d="M156 224V134L167 118L178 134V218Z"/><path class="bar b4" d="M188 214V108L199 92L210 108V200Z"/></g>
+<text class="word" x="140" y="312" text-anchor="middle" font-family="system-ui,sans-serif" font-size="36" font-weight="800" letter-spacing="7" fill="url(#au2)">TRADEMAX</text></svg><i></i><small style="color:#ffcc66;letter-spacing:.15em">Made by Anurag</small></div>
+<nav aria-label="Menu"><b>TRADEMAX</b><a href="#as">Assistant</a><a href="#ch">Charts</a><a href="#sg">Signal</a><a href="#cr">Crypto</a><a href="#jr">Journal</a><a href="#ct">Contact</a></nav>
+<header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMzMwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImF1IiB4MT0iMCIgeTE9IjEiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYzk4MjJiIi8+PHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiNmZmNjNjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmU3YTgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2F1KSIgc3Ryb2tlLXdpZHRoPSIyMCI+PHBhdGggY2xhc3M9InJpbmciIHBhdGhMZW5ndGg9IjEiIGQ9Ik0yMzIgODJBMTEwIDExMCAwIDEgMSAxNzggNDIiLz4KPHBhdGggY2xhc3M9ImFycm93IiBwYXRoTGVuZ3RoPSIxIiBkPSJNNjIgMjI2QzQ4IDE5MCA2NiAxNjIgMTAwIDEzNkwyMzAgMzgiLz48L2c+CjxwYXRoIGNsYXNzPSJoZWFkIiBmaWxsPSJ1cmwoI2F1KSIgZD0iTTE5NiAyNEwyNTggMThMMjQ2IDgwWiIvPgo8ZyBmaWxsPSJ1cmwoI2F1KSI+PHBhdGggY2xhc3M9ImJhciBiMSIgZD0iTTkyIDIxMFYxODBMMTAzIDE2NEwxMTQgMTgwVjIxOFoiLz48cGF0aCBjbGFzcz0iYmFyIGIyIiBkPSJNMTI0IDIyMlYxNThMMTM1IDE0MkwxNDYgMTU4VjIyNFoiLz48cGF0aCBjbGFzcz0iYmFyIGIzIiBkPSJNMTU2IDIyNFYxMzRMMTY3IDExOEwxNzggMTM0VjIxOFoiLz48cGF0aCBjbGFzcz0iYmFyIGI0IiBkPSJNMTg4IDIxNFYxMDhMMTk5IDkyTDIxMCAxMDhWMjAwWiIvPjwvZz4KPHRleHQgY2xhc3M9IndvcmQiIHg9IjE0MCIgeT0iMzEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI4MDAiIGxldHRlci1zcGFjaW5nPSI3IiBmaWxsPSJ1cmwoI2F1KSI+VFJBREVNQVg8L3RleHQ+PC9zdmc+" alt="TradeMax"><h1>Apna trading desk, ek jagah</h1><p>Live charts, signal analysis, journal aur voice assistant</p></header>
+<button id="fab" type="button" aria-label="Trade calculator kholein"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#000" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8v4H8zM8 14h.1M12 14h.1M16 14h.1M8 18h.1M12 18h.1M16 18h.1" stroke-linecap="round"/></svg></button>
+<dialog id="calc"><h2>Trade calculator</h2><form id="kf">
+<label>Balance ($)<input id="kb" type="number" step="any" min="0"></label>
+<label>Risk (%)<input id="kr" type="number" step="any" min="0" value="1"></label>
+<label>Entry price<input id="ke" type="number" step="any"></label>
+<label>Stop-loss<input id="ks" type="number" step="any"></label>
+<label>Target<input id="kt" type="number" step="any"></label></form>
+<p id="ko" aria-live="polite">Values bharein.</p><button type="button" onclick="calc.close()">Band karein</button></dialog>
+<main>
+<section id="as"><h2>TradeMax Assistant</h2><div id="log" aria-live="polite" style="max-height:220px;overflow:auto"><p>Namaste! Boliye: "gold price", "bitcoin signal", "journal summary".</p></div>
+<form id="cf"><input id="cmd" placeholder="Command likhein" aria-label="Command"><button>Bhejo</button><button type="button" id="mic">🎤 Boliye</button></form></section>
+<section id="ch"><h2>Live charts</h2><div class="grid" id="charts"></div></section>
+<section id="sg"><h2>AI signal agent</h2>
+<form id="af"><select id="sym"><option value="PAXGUSDT">Gold (PAXG, XAUUSD ke kareeb)</option><option value="BTCUSDT">BTC/USDT</option><option value="ETHUSDT">ETH/USDT</option><option value="SOLUSDT">SOL/USDT</option></select>
+<select id="tf"><option>5m</option><option selected>15m</option><option>1h</option><option>4h</option></select><button>Analyse karo</button></form>
+<div id="out" aria-live="polite">Market aur timeframe chun kar Analyse dabayein.</div></section>
+<section id="cr"><h2>Crypto screener</h2><div id="scr" class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div></section>
+<section id="jr"><h2>Trading journal</h2>
+<form id="jf"><input type="date" name="d" required aria-label="Date"><input name="p" placeholder="Pair" required><select name="s" aria-label="Side"><option>BUY</option><option>SELL</option></select><input type="number" step="any" name="pl" placeholder="P/L (+/-)" required><input name="n" placeholder="Reason / seekh"><button>Trade save karo</button></form>
+<p id="sum"></p><div class="scroll"><table id="jt"></table></div></section>
+<p>Signals sirf educational hain, financial advice nahi. Nuksaan ho sakta hai.</p>
+<p><b style="color:var(--g)">Made by Anurag</b></p>
+<section id="ct"><h2>Contact us</h2><p><b>Anurag Raj</b></p>
+<p>Email: <a style="color:var(--g)" href="mailto:anurag.bp.ch@gmail.com">anurag.bp.ch@gmail.com</a></p>
+<p>Phone: <a style="color:var(--g)" href="tel:+919523701426">+91 9523701426</a></p></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+for(const [sym,name,tv] of [['PAXGUSDT','Gold (PAXG/USDT)','OANDA:XAUUSD'],['BTCUSDT','BTC/USDT','BINANCE:BTCUSDT'],['ETHUSDT','ETH/USDT','BINANCE:ETHUSDT'],['SOLUSDT','SOL/USDT','BINANCE:SOLUSDT']]){
+const box=document.createElement('div');
+box.innerHTML=`<p><b>${name}</b> <span>Load ho raha hai…</span></p><svg viewBox="0 0 600 260" preserveAspectRatio="none" style="width:100%;height:260px" role="img" aria-label="${name} 15 minute chart"></svg><a style="color:var(--g)" target="_blank" rel="noopener" href="https://www.tradingview.com/chart/?symbol=${tv}">TradingView par kholein</a>`;
+$('charts').appendChild(box);
+const info=box.querySelector('span'),svg=box.querySelector('svg');
+const load=async()=>{try{const r=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${sym}&interval=15m&limit=60`);if(!r.ok)throw 0;
+const k=(await r.json()).map(x=>x.slice(1,5).map(Number)),hi=Math.max(...k.map(x=>x[1])),lo=Math.min(...k.map(x=>x[2])),y=v=>250-(v-lo)/(hi-lo||1)*240;
+svg.innerHTML=k.map(([o,h,l,c],i)=>{const x=i*10+5,col=c>=o?'#26c08a':'#f0596e';return `<path d="M${x} ${y(h)}V${y(l)}" stroke="${col}"/><rect x="${x-3.5}" y="${y(Math.max(o,c))}" width="7" height="${Math.max(1,Math.abs(y(o)-y(c)))}" fill="${col}"/>`}).join('');
+info.textContent=`${k[k.length-1][3]} | 15m | ${new Date().toLocaleTimeString()}`}catch{info.textContent='Live data load nahi hua (internet ya app ne roka hai).'}};
+load();setInterval(load,5000)}
+const sc=document.createElement('script');sc.src='https://s3.tradingview.com/external-embedding/embed-widget-screener.js';
+sc.textContent=JSON.stringify({width:'100%',height:450,defaultColumn:'overview',screener_type:'crypto_mkt',displayCurrency:'USD',colorTheme:'dark',locale:'en'});$('scr').appendChild(sc);
+
+const ema=(a,n)=>{let e=a[0];return a.map(v=>e+=(v-e)*2/(n+1))};
+function indicators(k){
+const h=k.map(x=>+x[2]),l=k.map(x=>+x[3]),c=k.map(x=>+x[4]);
+const diff=c.map((v,i)=>i?v-c[i-1]:0),up=ema(diff.map(d=>Math.max(d,0)),27),dn=ema(diff.map(d=>Math.max(-d,0)),27);
+return {h,l,c,f:ema(c,9),s:ema(c,21),rsi:up.map((u,i)=>100*u/(u+dn[i]||1)),
+atr:ema(c.map((v,i)=>i?Math.max(h[i]-l[i],Math.abs(h[i]-c[i-1]),Math.abs(l[i]-c[i-1])):h[i]-l[i]),27)}}
+const signal=(d,i)=>d.f[i]>d.s[i]&&d.rsi[i]>50&&d.rsi[i]<70?'BUY':d.f[i]<d.s[i]&&d.rsi[i]<50&&d.rsi[i]>30?'SELL':'WAIT';
+function backtest(d){let win=0,total=0;
+for(let i=50;i<d.c.length;i++){const g=signal(d,i);if(g==='WAIT')continue;
+const k=g==='BUY'?1:-1,tp=d.c[i]+k*1.5*d.atr[i],sl=d.c[i]-k*d.atr[i];
+for(let j=i+1;j<d.c.length;j++){const lose=k>0?d.l[j]<=sl:d.h[j]>=sl,won=k>0?d.h[j]>=tp:d.l[j]<=tp;
+if(lose||won){total++;if(!lose)win++;i=j;break}}}
+return {total,rate:total?Math.round(win/total*100):0}}
+$('af').onsubmit=async e=>{e.preventDefault();$('out').textContent='Analyse ho raha hai…';
+try{const r=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${$('sym').value}&interval=${$('tf').value}&limit=1000`);
+if(!r.ok)throw 0;const d=indicators((await r.json()).slice(0,-1)),i=d.c.length-1,g=signal(d,i),k=g==='SELL'?-1:1,p=d.c[i],b=backtest(d),f=v=>v.toFixed(2);
+$('out').innerHTML=`<h2 class="${g}">${g}</h2><p>Price ${f(p)}${g==='WAIT'?'':` | Stop-loss ${f(p-k*d.atr[i])} | Target ${f(p+k*1.5*d.atr[i])}`}</p>
+<ul><li>EMA 9 (${f(d.f[i])}) EMA 21 (${f(d.s[i])}) se ${d.f[i]>d.s[i]?'upar: uptrend':'neeche: downtrend'}.</li><li>RSI ${f(d.rsi[i])}.</li><li>ATR ${f(d.atr[i])}, isi se stop-loss aur target bane.</li>${g==='WAIT'?'<li>Trend aur RSI ek saath confirm nahi kar rahe.</li>':''}</ul>
+<p>Pichhle data par win rate: <b>${b.rate}%</b> (${b.total} trades, fees shamil nahi). Yeh future ki guarantee nahi hai.</p>`}
+catch{$('out').textContent='Data load nahi hua. Internet check karke dobara Analyse dabayein.'}};
+
+let J=[];try{J=JSON.parse(localStorage.getItem('tm-journal'))||[]}catch{}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+function draw(){$('jt').innerHTML=J.map((t,i)=>`<tr><td>${esc(t.d)}</td><td>${esc(t.p)}</td><td class="${esc(t.s)}">${esc(t.s)}</td><td>${esc(t.pl)}</td><td>${esc(t.n)}</td><td><button data-i="${i}">Hatao</button></td></tr>`).join('');
+const w=J.filter(t=>+t.pl>0).length;$('sum').textContent=J.length?`Trades ${J.length} | Win rate ${Math.round(w/J.length*100)}% | Net P/L ${J.reduce((a,t)=>a+ +t.pl,0).toFixed(2)}`:'Abhi koi trade nahi. Pehla trade upar save karein.'}
+const save=()=>{try{localStorage.setItem('tm-journal',JSON.stringify(J))}catch{}draw()};
+$('jf').onsubmit=e=>{e.preventDefault();J.push(Object.fromEntries(new FormData(e.target)));save();e.target.reset()};
+$('jt').onclick=e=>{const i=e.target.dataset.i;if(i!==undefined){J.splice(i,1);save()}};
+draw();
+
+const add=(who,t)=>{const p=document.createElement('p');p.textContent=who+': '+t;$('log').appendChild(p);$('log').scrollTop=1e9};
+function reply(t){add('TradeMax',t);if(window.speechSynthesis){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='hi-IN';speechSynthesis.speak(u)}}
+async function run(text){add('Aap',text);const q=text.toLowerCase();
+const coin=[[/gold|xau|sona|सोना|गोल्ड/,'PAXGUSDT','Gold'],[/btc|bitcoin|बिटकॉइन/,'BTCUSDT','Bitcoin'],[/eth|इथेरियम/,'ETHUSDT','Ethereum'],[/solana|\bsol\b|सोलाना/,'SOLUSDT','Solana']].find(x=>x[0].test(q));
+const go=id=>$(id).closest('section').scrollIntoView({behavior:'smooth'});
+if(/journal|जर्नल/.test(q)){go('jf');return reply($('sum').textContent)}
+if(/chart|चार्ट/.test(q)){go('charts');return reply('Yeh rahe live charts.')}
+if(/signal|analy|सिग्नल|एनालिसिस/.test(q)){if(!coin)return reply('Kiska signal chahiye? Gold, Bitcoin, Ethereum ya Solana?');
+$('sym').value=coin[1];go('af');await $('af').onsubmit({preventDefault(){}});return reply(coin[2]+'. '+$('out').innerText)}
+if(coin){try{const r=await fetch('https://data-api.binance.vision/api/v3/ticker/price?symbol='+coin[1]);if(!r.ok)throw 0;return reply(`${coin[2]} ka price ${(+(await r.json()).price).toFixed(2)} dollar hai.`)}catch{return reply('Price load nahi hua. Internet check karein.')}}
+reply('Yeh command samajh nahi aayi. Price, signal, chart ya journal boliye.')}
+$('cf').onsubmit=e=>{e.preventDefault();const v=$('cmd').value.trim();if(v){$('cmd').value='';run(v)}};
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+$('mic').onclick=()=>{if(!SR)return reply('Is browser mein voice nahi chalti. Chrome mein kholein.');
+const r=new SR();r.lang='hi-IN';r.onresult=e=>run(e.results[0][0].transcript);r.onerror=()=>reply('Awaaz nahi mili. Mic permission check karein.');r.onend=()=>$('mic').textContent='🎤 Boliye';$('mic').textContent='Sun raha hoon…';r.start()};
+
+const fab=$('fab');let dr=null,moved=false;
+fab.onpointerdown=e=>{const r=fab.getBoundingClientRect();dr={x:e.clientX,y:e.clientY,l:r.left,t:r.top};moved=false;fab.setPointerCapture(e.pointerId)};
+fab.onpointermove=e=>{if(!dr)return;const dx=e.clientX-dr.x,dy=e.clientY-dr.y;if(Math.hypot(dx,dy)>6)moved=true;if(!moved)return;
+fab.style.left=Math.min(Math.max(0,dr.l+dx),innerWidth-58)+'px';fab.style.top=Math.min(Math.max(0,dr.t+dy),innerHeight-58)+'px';fab.style.right=fab.style.bottom='auto'};
+fab.onpointerup=fab.onpointercancel=()=>dr=null;
+fab.onclick=()=>{if(!moved)$('calc').showModal();moved=false};
+$('kf').onsubmit=e=>e.preventDefault();
+$('kf').oninput=()=>{const [b,r,e,s,t]=['kb','kr','ke','ks','kt'].map(i=>parseFloat($(i).value)),d=Math.abs(e-s);
+if(!(b>0&&r>0&&e>0&&s>0&&d>0))return $('ko').textContent='Balance, risk, entry aur stop-loss bharein.';
+const risk=b*r/100,q=risk/d;let h=`Risk: $${risk.toFixed(2)}<br>Quantity: ${q.toFixed(4)} units<br>Gold lot (100 oz): ${(q/100).toFixed(3)}`;
+if(t>0){if((t-e)*(e-s)<=0)h+='<br>Target entry ke galat taraf hai.';else h+=`<br>Target profit: $${(q*Math.abs(t-e)).toFixed(2)}<br>Risk:Reward = 1:${(Math.abs(t-e)/d).toFixed(2)}`}
+$('ko').innerHTML=h};
+</script>
+</body>
+</html>
